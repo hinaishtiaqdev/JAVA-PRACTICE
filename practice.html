@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Basics Practice</title>
+</head>
+<body>
+
+    <h1>JavaScript Practice - Basics to Loops</h1>
+
+    <script>
+
+    console.log("Hello JavaScript!");
+    console.log("Welcome to JavaScript Practice");
+
+
+
+    let studentName = "Hina";
+    let age = 20;
+
+    const university = "NUML";
+
+    var semester = 6;
+
+    age = 21;  
+
+    console.log("Name:", studentName);
+    console.log("Age:", age);
+    console.log("University:", university);
+    console.log("Semester:", semester);
+
+
+    let name = "Hina";       // String
+    let marks = 85;          // Number
+    let isPassed = true;     // Boolean
+    let result;              // Undefined
+    let selectedCourse = null; // Null
+
+    console.log(typeof name);
+    console.log(typeof marks);
+    console.log(typeof isPassed);
+    console.log(typeof result);
+    console.log(typeof selectedCourse);
+
+
+    // Arithmetic Operators
+
+    let num1 = 20;
+    let num2 = 10;
+
+    console.log("Addition:", num1 + num2);
+    console.log("Subtraction:", num1 - num2);
+    console.log("Multiplication:", num1 * num2);
+    console.log("Division:", num1 / num2);
+    console.log("Remainder:", num1 % num2);
+
+
+    // Comparison Operators
+
+    console.log(20 > 10);
+    console.log(20 < 10);
+    console.log(20 >= 20);
+    console.log(20 === 20);
+    console.log(20 !== 10);
+    console.log(20 == "20");  // true
+    console.log(20 === "20"); // false
+
+
+    // Logical Operators
+
+    let studentAge = 20;
+
+    console.log(studentAge >= 18 && studentAge <= 25);
+    console.log(studentAge < 18 || studentAge > 30);
+    console.log(!(studentAge >= 18));
+
+
+    // Nullish Coalescing Operator (??)
+
+    let course = null;
+
+    let finalCourse = course ?? "Software Engineering";
+
+    console.log(finalCourse);
+
+
+    // Optional Chaining (?.)
+
+    let student = {
+        name: "Hina"
+    };
+
+    console.log(student.name);
+    console.log(student.address?.city);
+
+
+    // Ternary Operator
+
+    let ageCheck = 20;
+
+    let status = ageCheck >= 18 ? "Adult" : "Child";
+
+    console.log(status);
+
+    // IF ELSE
+
+    let studentMarks = 75;
+
+    if (studentMarks >= 80) {
+
+        console.log("Grade A");
+
+    } else if (studentMarks >= 70) {
+
+        console.log("Grade B");
+
+    } else if (studentMarks >= 50) {
+
+        console.log("Grade C");
+
+    } else {
+
+        console.log("Fail");
+
+    }
+
+
+    // SWITCH STATEMENT
+
+    let day = 3;
+
+    switch (day) {
+
+        case 1:
+            console.log("Monday");
+            break;
+
+        case 2:
+            console.log("Tuesday");
+            break;
+
+        case 3:
+            console.log("Wednesday");
+            break;
+
+        case 4:
+            console.log("Thursday");
+            break;
+
+        default:
+            console.log("Invalid Day");
+
+    }
+
+
+
+
+    // FOR LOOP
+
+    console.log("FOR LOOP");
+
+    for (let i = 1; i <= 5; i++) {
+
+        console.log("Number:", i);
+
+    }
+
+
+    // WHILE LOOP
+
+    console.log("WHILE LOOP");
+
+    let count = 1;
+
+    while (count <= 5) {
+
+        console.log("Count:", count);
+
+        count++;
+
+    }
+
+
+    // FOR...OF LOOP
+
+    console.log("FOR...OF LOOP");
+
+    let subjects = ["JavaScript", "HTML", "CSS", "React"];
+
+    for (let subject of subjects) {
+
+        console.log(subject);
+
+    }
+
+
+    // FOR...IN LOOP
+
+    console.log("FOR...IN LOOP");
+
+    let studentInfo = {
+        name: "Hina",
+        age: 20,
+        semester: 6,
+        department: "Software Engineering"
+    };
+
+    for (let key in studentInfo) {
+
+        console.log(key, ":", studentInfo[key]);
+
+    }
+
+
+    console.log("JavaScript Practice Completed!");
+
+    </script>
+
+</body>
+</html>
